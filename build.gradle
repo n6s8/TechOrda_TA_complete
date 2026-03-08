@@ -1,0 +1,48 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JUnit 5 (BOM + Jupiter)
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+    testRuntimeOnly  'org.junit.platform:junit-platform-launcher'
+
+    // JUnit 4 — required so @RunWith(Cucumber.class) compiles and runs
+    testImplementation 'junit:junit:4.13.2'
+    testRuntimeOnly  'org.junit.vintage:junit-vintage-engine:5.10.0'
+
+    // Cucumber
+    testImplementation 'io.cucumber:cucumber-java:7.15.0'
+    testImplementation 'io.cucumber:cucumber-junit:7.15.0'
+
+    // Selenium
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.11.0'
+
+    // RestAssured
+    testImplementation 'io.rest-assured:rest-assured:5.4.0'
+
+    // Log4j
+    testImplementation 'org.apache.logging.log4j:log4j-core:2.20.0'
+    testImplementation 'org.apache.logging.log4j:log4j-api:2.20.0'
+
+    // ReportPortal Log4j appender
+    testImplementation 'com.epam.reportportal:logger-java-log4j:5.0.2'
+}
+
+test {
+    useJUnitPlatform()
+    systemProperties System.properties
+}

@@ -1,0 +1,253 @@
+2026-03-08 14:30:56 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:00 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:01 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:31:05 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:31:05 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:31:05 [Test worker] INFO  SolutionsHubSteps - Title='About Us Page | EPAM SolutionsHub', URL='https://solutionshub.epam.com/about', expected='{'}
+2026-03-08 14:31:05 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:31:05 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:07 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:07 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:31:09 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:31:09 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:10 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:10 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:31:12 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:31:12 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:31:12 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/assets', expected='{'}
+2026-03-08 14:31:12 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:31:13 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:14 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:14 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:31:16 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:31:19 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:31:21 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:31:23 [Test worker] INFO  SolutionsHubSteps - Clicked first card. URL now: https://solutionshub.epam.com/catalog
+2026-03-08 14:31:25 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:26 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:26 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:31:28 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:31:28 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:31:28 [Test worker] INFO  SolutionsHubSteps - Title='Software news 2024 - EPAM SolutionsHub', URL='https://solutionshub.epam.com/blog', expected='{'}
+2026-03-08 14:31:28 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:31:28 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:29 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:29 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:31:31 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:31:38 [Test worker] INFO  SolutionsHubSteps - findCards() -> 86 element(s)
+2026-03-08 14:31:44 [Test worker] INFO  SolutionsHubSteps - findCards() -> 86 element(s)
+2026-03-08 14:31:44 [Test worker] INFO  SolutionsHubSteps - Found 19 visible image(s)
+2026-03-08 14:31:45 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:46 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:46 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides
+2026-03-08 14:31:48 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides
+2026-03-08 14:31:48 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:31:48 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/guides', expected='{'}
+2026-03-08 14:31:48 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:31:48 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:49 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:49 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides
+2026-03-08 14:31:53 [Test worker] INFO  SolutionsHubSteps - Current URL: https://login.microsoftonline.com/epam.com/oauth2/v2.0/authorize?scope=openid+profile+email&state=MVapvOz7M6HLQ76D8RIKP5GfdH_EzgYXlK-m5k8Xzxg.5gRICFhrQNI.lEvraKYfSaO22zjFPfkLgg.eyJydSI6Imh0dHBzOi8vc29sdXRpb25zaHViLmVwYW0uY29tL2F1dGgiLCJydCI6ImNvZGUifQ&response_type=code&client_id=9c24f30e-3beb-4740-b183-888de9d8596b&redirect_uri=https%3A%2F%2Faccess.epam.com%2Fauth%2Frealms%2Fplusx%2Fbroker%2Fepam-microsoft%2Fendpoint&max_age=86400&sso_reload=true
+2026-03-08 14:31:54 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:55 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:55 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions
+2026-03-08 14:31:57 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions
+2026-03-08 14:31:57 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:31:57 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/solutions', expected='{'}
+2026-03-08 14:31:57 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:31:57 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:31:58 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:31:58 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions
+2026-03-08 14:31:59 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions
+2026-03-08 14:33:42 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:33:44 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:33:44 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:33:46 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:33:46 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:33:46 [Test worker] INFO  SolutionsHubSteps - Title='About Us Page | EPAM SolutionsHub', URL='https://solutionshub.epam.com/about', expected='{'}
+2026-03-08 14:33:46 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:33:47 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:33:48 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:33:48 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:33:49 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:33:50 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:33:51 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:33:51 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:33:53 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:33:53 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:33:53 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/assets', expected='{'}
+2026-03-08 14:33:53 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:33:53 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:33:54 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:33:54 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:33:55 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:33:58 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:34:01 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:34:03 [Test worker] INFO  SolutionsHubSteps - Clicked first card. URL now: https://solutionshub.epam.com/catalog
+2026-03-08 14:34:04 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:05 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:05 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:34:07 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:34:07 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:34:07 [Test worker] INFO  SolutionsHubSteps - Title='Software news 2024 - EPAM SolutionsHub', URL='https://solutionshub.epam.com/blog', expected='{'}
+2026-03-08 14:34:07 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:34:07 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:08 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:09 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:34:10 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:34:17 [Test worker] INFO  SolutionsHubSteps - findCards() -> 86 element(s)
+2026-03-08 14:34:23 [Test worker] INFO  SolutionsHubSteps - findCards() -> 86 element(s)
+2026-03-08 14:34:23 [Test worker] INFO  SolutionsHubSteps - Found 19 visible image(s)
+2026-03-08 14:34:24 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:25 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:25 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides
+2026-03-08 14:34:26 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides
+2026-03-08 14:34:26 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:34:26 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/guides', expected='{'}
+2026-03-08 14:34:26 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:34:27 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:28 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:28 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:34:29 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:34:30 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:30 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:30 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions
+2026-03-08 14:34:32 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions
+2026-03-08 14:34:32 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:34:32 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/solutions', expected='{'}
+2026-03-08 14:34:32 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:34:33 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:34:34 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:34:34 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:34:35 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:34:37 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:34:39 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:35:45 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:35:48 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:35:48 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:35:50 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:35:50 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:35:50 [Test worker] INFO  SolutionsHubSteps - Title='About Us Page | EPAM SolutionsHub', URL='https://solutionshub.epam.com/about', expected='{'}
+2026-03-08 14:35:50 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:35:51 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:35:52 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:35:52 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:35:54 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:35:54 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:35:55 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:35:55 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:35:57 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:35:57 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:35:57 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/assets', expected='{'}
+2026-03-08 14:35:57 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:35:57 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:35:58 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:35:58 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:35:59 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:36:01 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:36:04 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:36:06 [Test worker] INFO  SolutionsHubSteps - Clicked first card. URL now: https://solutionshub.epam.com/assets
+2026-03-08 14:36:06 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:07 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:07 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:36:09 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:36:09 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:36:09 [Test worker] INFO  SolutionsHubSteps - Title='Software news 2024 - EPAM SolutionsHub', URL='https://solutionshub.epam.com/blog', expected='{'}
+2026-03-08 14:36:09 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:36:09 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:10 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:10 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:36:11 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:36:14 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:36:16 [Test worker] INFO  SolutionsHubSteps - findCards() -> 1 element(s)
+2026-03-08 14:36:16 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:17 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:17 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides
+2026-03-08 14:36:19 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides
+2026-03-08 14:36:19 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:36:19 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/guides', expected='{'}
+2026-03-08 14:36:19 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:36:19 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:20 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:20 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:36:21 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:36:21 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:36:21 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:36:22 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:22 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:22 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions
+2026-03-08 14:36:24 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions
+2026-03-08 14:36:24 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:36:24 [Test worker] INFO  SolutionsHubSteps - Title='Cloudflare: Rate limit', URL='https://solutionshub.epam.com/solutions', expected='{'}
+2026-03-08 14:36:24 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:36:24 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:36:25 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:36:25 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:36:27 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:36:29 [Test worker] INFO  SolutionsHubSteps - findCards() -> 0 element(s)
+2026-03-08 14:37:32 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:34 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:34 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:37:37 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:37:37 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:37:37 [Test worker] INFO  SolutionsHubSteps - Title='About Us Page | EPAM SolutionsHub', URL='https://solutionshub.epam.com/about', expected='{'}
+2026-03-08 14:37:37 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:37:37 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:38 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:38 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/about
+2026-03-08 14:37:40 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/about
+2026-03-08 14:37:40 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:41 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:41 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:37:43 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:37:43 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:37:43 [Test worker] INFO  SolutionsHubSteps - Title='EPAM SolutionsHub | Software and Digital Service Solutions', URL='https://solutionshub.epam.com/assets', expected='{'}
+2026-03-08 14:37:43 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:37:43 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:44 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:44 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/assets
+2026-03-08 14:37:46 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/assets
+2026-03-08 14:37:48 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:37:51 [Test worker] INFO  SolutionsHubSteps - findCards() -> 6 element(s)
+2026-03-08 14:37:53 [Test worker] INFO  SolutionsHubSteps - Clicked first card. URL now: https://solutionshub.epam.com/catalog
+2026-03-08 14:37:54 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:55 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:55 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:37:56 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:37:57 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:37:57 [Test worker] INFO  SolutionsHubSteps - Title='Software news 2024 - EPAM SolutionsHub', URL='https://solutionshub.epam.com/blog', expected='{'}
+2026-03-08 14:37:57 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:37:57 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:37:58 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:37:58 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:37:59 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:37:59 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/blog
+2026-03-08 14:38:00 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/blog
+2026-03-08 14:38:01 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:38:01 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:38:01 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:38:02 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:38:02 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides
+2026-03-08 14:38:03 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides
+2026-03-08 14:38:03 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:38:03 [Test worker] INFO  SolutionsHubSteps - Title='Cloudflare: Rate limit', URL='https://solutionshub.epam.com/guides', expected='{'}
+2026-03-08 14:38:03 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:38:03 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:38:04 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:38:04 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:38:07 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/guides?search=xyznonexistent99
+2026-03-08 14:38:07 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:38:07 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:38:07 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:38:08 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:38:08 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions
+2026-03-08 14:38:10 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions
+2026-03-08 14:38:10 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:38:10 [Test worker] INFO  SolutionsHubSteps - Title='Cloudflare: Rate limit', URL='https://solutionshub.epam.com/solutions', expected='{'}
+2026-03-08 14:38:10 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
+2026-03-08 14:38:10 [Test worker] INFO  SolutionsHubSteps - Initialising ChromeDriver
+2026-03-08 14:38:11 [Test worker] INFO  SolutionsHubSteps - ChromeDriver ready
+2026-03-08 14:38:11 [Test worker] INFO  SolutionsHubSteps - Navigating to: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:38:13 [Test worker] INFO  SolutionsHubSteps - Current URL: https://solutionshub.epam.com/solutions?search=cloud
+2026-03-08 14:38:13 [Test worker] INFO  SolutionsHubSteps - HTTP 200 check passed
+2026-03-08 14:38:13 [Test worker] INFO  SolutionsHubSteps - document.readyState='{'}
